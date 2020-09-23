@@ -7,4 +7,5 @@ raspberry pi getur létilega tengt netinu en arduino þarf external hardware til
 2.Hvenær og afhverju getur það verið gagnlegt að tengja Arduino og Raspberry Pi saman?
 það getur verið gott að tengja þá saman því þá færðu fleyri pinna og léttara að kóða í arduino.
 
-
+3.2 Serial tenging með usb, Arduino til RPi
+1.Láttu Arduino senda strenginn “Hello from Arduino” til Raspberry Pi. Raspberry Pi við móttöku prentar út strenginn og lætur LED blikka.
