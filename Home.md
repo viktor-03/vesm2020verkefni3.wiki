@@ -4,5 +4,7 @@ raspberry pi er mini computer og getur verið með mörg forrit í einu en ardui
 maður þarf sd kort fyrir raspberry pi en arduino er með plás á sér.
 raspberry pi getur létilega tengt netinu en arduino þarf external hardware til að tengjast netinu.
 
-2.
+2.Hvenær og afhverju getur það verið gagnlegt að tengja Arduino og Raspberry Pi saman?
+það getur verið gott að tengja þá saman því þá færðu fleyri pinna og léttara að kóða í arduino.
+
 
