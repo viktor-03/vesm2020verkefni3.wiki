@@ -9,3 +9,7 @@ raspberry pi getur létilega tengt netinu en arduino þarf external hardware til
 
 3.2 Serial tenging með usb, Arduino til RPi
 1.Láttu Arduino senda strenginn “Hello from Arduino” til Raspberry Pi. Raspberry Pi við móttöku prentar út strenginn og lætur LED blikka.
+https://youtu.be/UhasPiFb2mk
+
+3.3
+
