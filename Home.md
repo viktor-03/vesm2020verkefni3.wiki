@@ -25,9 +25,14 @@ Kostir: Það hefur fullkominn sveigjanleika fyrir bitana sem eru fluttir þ.e.a
 Ókostir: Það þarf meiri pinna á IC-pakka til að bera saman við I²C, Það styður aðeins eitt aðal tæki, Engar villuleiðbeiningar.
 
 2.Hvenær er betra að nota SPI fremur en Serial Ports (TX og RX)?
+SPI is better for a short distance.
 
 3.Hver er helsti munurinn á SPI og I2C og hvenær myndir þú frekar nota SPI?
 
 I2C er samskiptareglur um hálf tvíhliða.    SPI er full-duplex siðareglur.
 
 I2C er betra fyrir langlínur.           SPI er betra í stuttri fjarlægð.
+
+
+3.9 og 3.10
+þú sagðir okkur að geyma þetta 
