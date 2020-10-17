@@ -19,10 +19,10 @@ https://youtu.be/UhasPiFb2mk
 
 3.8
 1.Hvað er SPI? Hverjir eru helstu kostir og ókostir?
-Kostir: Það hefur fullkominn sveigjanleika fyrir bitana sem eru fluttir þ.e.a.s. ekki takmarkaðir við 8 bita orð, Það hefur mjög einfalt tengi vélbúnaðar, 
 
-Ókostir: Það þarf meiri pinna á IC-pakka til að bera saman við I²C, Það styður aðeins eitt aðal tæki, Engar villuleiðbeiningar
+Kostir: Það hefur fullkominn sveigjanleika fyrir bitana sem eru fluttir þ.e.a.s. ekki takmarkaðir við 8 bita orð, Það hefur mjög einfalt tengi vélbúnaðar.
 
+Ókostir: Það þarf meiri pinna á IC-pakka til að bera saman við I²C, Það styður aðeins eitt aðal tæki, Engar villuleiðbeiningar.
 
 2.Hvenær er betra að nota SPI fremur en Serial Ports (TX og RX)?
 3.Hver er helsti munurinn á SPI og I2C og hvenær myndir þú frekar nota SPI?
